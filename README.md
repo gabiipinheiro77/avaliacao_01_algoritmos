@@ -1,2 +1,7 @@
 # avaliacao_01_algoritmos
-avaliação caixeta
+Avaliação Algoritmos
+Nome:Gabriela Rocha Pinheiro
+Curso:Técnico em Informática para Internet
+Descrição Geral:
+
+Explicações Desisões:
